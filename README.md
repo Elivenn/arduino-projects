@@ -7,3 +7,4 @@ Small Arduino UNO projects I've been building while learning electronics and emb
 | # | Project | Components |
 | :-: | :--- | :--- |
 | 01 | [01-ParkingSensor](./01-ParkingSensor) | HC-SR04 Ultrasonic Sensor, 3 LEDs (Green/Yellow/Red), Buzzer |
+| 02 | [02-DistanceLightLCD](./02-DistanceLightLCD) | HC-SR04 Ultrasonic Sensor, LDR, 16x2 I2C LCD (`millis()`) |
