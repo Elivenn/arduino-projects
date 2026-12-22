@@ -2,6 +2,8 @@
 
 Reads distance from an HC-SR04 ultrasonic sensor and ambient light level from an LDR, updating a 16x2 I2C LCD every 500 ms using `millis()` (non-blocking).
 
+![Wiring Diagram](./wiring.svg)
+
 ## Pin Connections (Arduino UNO)
 
 | Component | Pin |

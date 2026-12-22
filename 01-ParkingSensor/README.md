@@ -6,6 +6,8 @@ A simple parking sensor using an HC-SR04 ultrasonic sensor, 3 LEDs, and a buzzer
 - **10 – 30 cm:** Yellow LED on, buzzer beeps faster as the object gets closer
 - **< 10 cm:** Red LED on, rapid buzzer alert
 
+![Wiring Diagram](./wiring.svg)
+
 ## Pin Connections (Arduino UNO)
 
 | Component | Pin |

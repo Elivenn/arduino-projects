@@ -7,6 +7,8 @@ An upgraded parking sensor that displays live distance on a 16x2 I2C LCD while c
 - **20 – 30 cm:** Green RGB + slow beep
 - **≥ 30 cm:** RGB off + buzzer silent
 
+![Wiring Diagram](./wiring.svg)
+
 ## Pin Connections (Arduino UNO)
 
 | Component | Pin |
